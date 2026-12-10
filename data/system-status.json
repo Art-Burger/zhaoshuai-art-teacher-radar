@@ -1,8 +1,8 @@
 {
   "first_build_date": "2026-09-09",
-  "last_data_update": "2026-12-09T20:18:32+08:00",
-  "last_automatic_update": "2026-12-09T20:18:32+08:00",
-  "next_scheduled_update": "2026-12-10T09:00:00+08:00",
+  "last_data_update": "2026-12-10T23:00:23+08:00",
+  "last_automatic_update": "2026-12-10T23:00:23+08:00",
+  "next_scheduled_update": "2026-12-11T09:00:00+08:00",
   "update_status": "partial",
   "status_label": "🟡 部分来源暂不可自动核实",
   "cloud_runner": "GitHub Actions",
